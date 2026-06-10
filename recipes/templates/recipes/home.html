@@ -1,0 +1,14 @@
+{% extends 'recipes/base.html' %}
+{% block content %}
+
+<h2>Welcome to the Recipe Book Website</h2>
+
+<p>
+Discover delicious recipes and learn how to prepare them.
+</p>
+
+<a href="{% url 'recipe_list' %}">
+    View Recipes
+</a>
+
+{% endblock %}
